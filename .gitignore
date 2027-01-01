@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/README.md
+!/collab/
+/collab/*
+!/collab/switch-sound.html
+!/desktop/
+/desktop/*
+!/desktop/*.cs
+!/desktop/app.manifest
+!/desktop/bridge.js
+!/desktop/build*.ps1
+!/desktop/SwitchLab.ico
+!/desktop/SwitchLab.png
